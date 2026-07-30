@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+.agents
+.agents/
+
+# Build / distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Test / coverage output
+htmlcov/
+
+# Large unused dataset files
+dataset/olist_geolocation_dataset.csv
+
